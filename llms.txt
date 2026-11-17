@@ -1,0 +1,25 @@
+# Alina Goiea
+
+> Front-end developer for e-commerce. Builds storefront themes, landing pages and checkouts in JavaScript, Twig and Shopify Liquid.
+
+Online CV, available in English and Spanish. Four years building storefront themes, landing pages and checkouts at Marbill Technologies, after nearly ten years in operations and customer support. 6+ years coding, 100+ landing pages and 10+ store themes shipped.
+
+## CV
+
+- [Online CV](https://cv.alina-goiea.com/): About, experience, skills, education and certifications on one page
+- [Experience](https://cv.alina-goiea.com/#experience): Front-end developer at Marbill Technologies (Jun 2022 to present), freelance and self-directed projects (Jan 2020 to May 2022), operations manager at Azelis Romania (Feb 2011 to Dec 2019)
+- [Skills](https://cv.alina-goiea.com/#skills): HTML5, CSS3, Tailwind CSS, Bootstrap 5, JavaScript (ES6+), Twig, Vue 3, HTML email, theme development, accessibility, Core Web Vitals and technical SEO
+- [Education](https://cv.alina-goiea.com/#education): Master's in Marketing and Public Relations and Bachelor's in Business Administration from the Academy of Economic Studies, Bucharest, plus certifications from Udacity, Zero To Mastery, Semrush Academy and Joshua George
+- [CV in English (PDF)](https://cv.alina-goiea.com/assets/Alina_Goiea_Frontend_Developer.pdf)
+- [CV in Spanish (PDF)](https://cv.alina-goiea.com/assets/Alina_Goiea_CV_Desarrolladora_Frontend.pdf)
+
+## Contact
+
+- [Email](mailto:costachealina25@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/alina-goiea-26350b53)
+- [GitHub](https://github.com/AlinaDev252)
+
+## Optional
+
+- [Portfolio](https://alina-goiea.com/): Selected work, store themes and personal projects
+- [Source code](https://github.com/AlinaDev252/cv): The CV site itself, built with HTML and Tailwind CSS
