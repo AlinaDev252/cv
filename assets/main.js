@@ -25,7 +25,7 @@ const es = {
     <li>Maqueté plantillas de email HTML responsive para pedidos, envíos y marketing.</li>
     <li>Creé pequeñas herramientas JavaScript que ayudan al equipo de contenido a traducir y revisar páginas en nuestras tiendas multi-idioma.</li>
     <li>Trabajé con marketing para convertir ideas de campaña en tareas de desarrollo claras y ayudé a planificar los sprints en Jira.</li>
-    <li>Uso herramientas de IA (GitHub Copilot, Claude, Gemini, ChatGPT) para agilizar mi trabajo diario, sobre todo para código repetitivo, primeros borradores de tests y refactorizaciones rápidas.</li>`,
+    <li>Uso herramientas de IA para programar a diario (Claude Code, GitHub Copilot, Gemini, ChatGPT), y reviso y pruebo todo lo que generan antes de publicarlo.</li>`,
   'job2.title': 'Freelance / Proyectos propios',
   'job2.dates': 'ene. 2020 – may. 2022',
   'job2.note': 'Dos años aprendiendo front-end por mi cuenta, desde mi primera página HTML hasta aplicaciones completas en Vue.',
@@ -33,7 +33,7 @@ const es = {
     <li>Desarrollé y publiqué aplicaciones web responsive con Vue 3 (Composition API, Pinia, Vue Router), Tailwind CSS y Firebase.</li>
     <li>Configuré builds de Webpack a medida y resolví problemas de estilos entre navegadores.</li>
     <li>Completé el Nanodegree Front End Web Developer de Udacity y el programa Vue.js Developer de Zero To Mastery.</li>`,
-  'job3.title': 'Responsable de Operaciones',
+  'job3.title': 'Responsable de Operaciones y Key User de Microsoft Dynamics AX',
   'job3.dates': 'feb. 2011 – dic. 2019',
   'job3.note': 'Ascendida en 2012 tras un año como Especialista de Atención al Cliente.',
   'job3.body': `
@@ -47,7 +47,7 @@ const es = {
   'skills.ux': 'UX y calidad',
   'skills.uxBody': 'Usabilidad, accesibilidad, Core Web Vitals, HTML semántico, SEO técnico',
   'skills.tools': 'Herramientas',
-  'skills.toolsBody': 'Git/GitHub, Figma, Webpack, Firebase, Jest, Jira, ClickUp, asistentes de IA para programar (GitHub Copilot, Claude, Gemini, ChatGPT)',
+  'skills.toolsBody': 'Git/GitHub, Figma, Webpack, Firebase, Jest, Jira, ClickUp, asistentes de IA para programar (Claude Code, GitHub Copilot, Gemini, ChatGPT)',
   'skills.lang': 'Idiomas',
   'skills.langBody': 'Rumano (nativo), español (C2), inglés (C1)',
   'edu.master': 'Máster en Marketing y Relaciones Públicas',

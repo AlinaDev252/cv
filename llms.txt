@@ -7,7 +7,7 @@ Online CV, available in English and Spanish. Four years building storefront them
 ## CV
 
 - [Online CV](https://cv.alina-goiea.com/): About, experience, skills, education and certifications on one page
-- [Experience](https://cv.alina-goiea.com/#experience): Front-end developer at Marbill Technologies (Jun 2022 to present), freelance and self-directed projects (Jan 2020 to May 2022), operations manager at Azelis Romania (Feb 2011 to Dec 2019)
+- [Experience](https://cv.alina-goiea.com/#experience): Front-end developer at Marbill Technologies (Jun 2022 to present), freelance and self-directed projects (Jan 2020 to May 2022), operations manager and Microsoft Dynamics AX key user at Azelis Romania (Feb 2011 to Dec 2019)
 - [Skills](https://cv.alina-goiea.com/#skills): HTML5, CSS3, Tailwind CSS, Bootstrap 5, JavaScript (ES6+), Twig, Vue 3, HTML email, theme development, accessibility, Core Web Vitals and technical SEO
 - [Education](https://cv.alina-goiea.com/#education): Master's in Marketing and Public Relations and Bachelor's in Business Administration from the Academy of Economic Studies, Bucharest, plus certifications from Udacity, Zero To Mastery, Semrush Academy and Joshua George
 - [CV in English (PDF)](https://cv.alina-goiea.com/assets/Alina_Goiea_Frontend_Developer.pdf)
