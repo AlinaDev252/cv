@@ -25,7 +25,7 @@ const es = {
     <li>Maqueté plantillas de email HTML responsive para pedidos, envíos y marketing.</li>
     <li>Creé pequeñas herramientas JavaScript que ayudan al equipo de contenido a traducir y revisar páginas en nuestras tiendas multi-idioma.</li>
     <li>Trabajé con marketing para convertir ideas de campaña en tareas de desarrollo claras y ayudé a planificar los sprints en Jira.</li>
-    <li>Uso herramientas de IA para programar a diario (Claude Code, GitHub Copilot, Gemini, ChatGPT), y reviso y pruebo todo lo que generan antes de publicarlo.</li>`,
+    <li>Usé a diario herramientas de IA para programar (Claude Code, GitHub Copilot, Gemini, ChatGPT), y revisé y probé todo lo que generaban antes de publicarlo.</li>`,
   'job2.title': 'Freelance / Proyectos propios',
   'job2.dates': 'ene. 2020 – may. 2022',
   'job2.note': 'Dos años aprendiendo front-end por mi cuenta, desde mi primera página HTML hasta aplicaciones completas en Vue.',
