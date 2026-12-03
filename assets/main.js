@@ -5,10 +5,11 @@ const es = {
   'hero.role': '<span class="inline-block">Desarrolladora Front-end para <span class="whitespace-nowrap">E-commerce</span></span><span class="hidden sm:inline"> | </span><span class="block sm:inline-block">JavaScript, Twig, Shopify Liquid</span>',
   'hero.intro': 'Llevo cuatro años creando temas de tienda, landing pages y checkouts para una plataforma e-commerce. Antes trabajé casi diez años en operaciones y atención al cliente, por eso siempre pienso en la persona que usa la página, no solo en el código.',
   'hero.download': 'Descargar CV (PDF)',
-  'hero.contact': 'Contactar',
+  'hero.copy': 'Copiar email',
+  'hero.copied': 'Copiado ✓',
   'about.title': 'Sobre mí',
   'about.body': `
-    <p>No empecé en tecnología. Dirigí un equipo de atención al cliente en Bucarest y era la persona a la que todos acudían cuando el ERP fallaba. En 2020 aprendí front-end por mi cuenta y en 2022 entré en Marbill, donde hoy trabajo en un equipo de cuatro desarrolladores front-end.</p>
+    <p>No empecé en tecnología. Dirigí un equipo de atención al cliente en Azelis, en Bucarest. Cuando actualizamos el ERP, probé los nuevos flujos, escribí las guías y formé al equipo. En 2020 aprendí front-end por mi cuenta y en 2022 entré en Marbill, donde hoy trabajo en un equipo de cuatro desarrolladores front-end.</p>
     <p>Lo que más me gusta del e-commerce es lo rápido que se ve el resultado: un checkout más rápido o una página de campaña más clara se nota en los números casi al momento. Por eso disfruto trabajando codo con codo con marketing: suelo ser quien convierte sus ideas en páginas que se pueden publicar, y los números nos dicen a todos qué ha funcionado.</p>`,
   'stats.years': 'Años programando',
   'stats.themes': 'Temas de tienda',
@@ -82,6 +83,26 @@ if (initial === 'es') setLang('es');
 document.getElementById('theme-toggle').addEventListener('click', () => {
   const dark = document.documentElement.classList.toggle('dark');
   try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+});
+
+const copyButton = document.getElementById('copy-email');
+const copyStatus = document.getElementById('copy-status');
+let copyTimer;
+copyButton.addEventListener('click', async () => {
+  const email = copyButton.dataset.email;
+  try {
+    await navigator.clipboard.writeText(email);
+  } catch (e) {
+    location.href = `mailto:${email}`;
+    return;
+  }
+  copyButton.dataset.copied = '';
+  copyStatus.textContent = copyButton.querySelector('[data-i18n="hero.copied"]').textContent;
+  clearTimeout(copyTimer);
+  copyTimer = setTimeout(() => {
+    delete copyButton.dataset.copied;
+    copyStatus.textContent = '';
+  }, 1500);
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();

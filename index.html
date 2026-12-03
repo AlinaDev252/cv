@@ -78,7 +78,11 @@
           <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
           <span data-i18n="hero.download">Download CV (PDF)</span>
         </a>
-        <a href="mailto:costachealina25@gmail.com" class="inline-flex items-center rounded-lg border border-line px-5 py-2.5 text-sm font-semibold text-heading hover:border-accent hover:text-accent dark:border-night-line dark:text-night-heading dark:hover:border-accent-bright dark:hover:text-accent-bright" data-i18n="hero.contact">Get in touch</a>
+        <button type="button" id="copy-email" data-email="costachealina25@gmail.com" class="group inline-grid items-center rounded-lg border border-line px-5 py-2.5 text-sm font-semibold text-heading hover:border-accent hover:text-accent active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent dark:border-night-line dark:text-night-heading dark:hover:border-accent-bright dark:hover:text-accent-bright dark:focus-visible:outline-accent-bright">
+          <span class="col-start-1 row-start-1 group-data-copied:invisible" data-i18n="hero.copy">Copy email</span>
+          <span class="invisible col-start-1 row-start-1 group-data-copied:visible" aria-hidden="true" data-i18n="hero.copied">Copied ✓</span>
+        </button>
+        <span id="copy-status" class="sr-only" role="status"></span>
       </div>
       <ul class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
         <li><a href="mailto:costachealina25@gmail.com" class="hover:text-accent dark:hover:text-accent-bright">costachealina25@gmail.com</a></li>
@@ -92,7 +96,7 @@
       <h2 id="about-title" class="text-xs font-bold uppercase tracking-widest text-accent dark:text-accent-bright" data-i18n="about.title">About</h2>
       <div class="mt-5 grid gap-8 md:grid-cols-[2fr_1fr]">
         <div class="space-y-4 leading-relaxed" data-i18n="about.body">
-          <p>I didn't start in tech. I ran a customer service team in Bucharest and was the go-to person when our ERP misbehaved. In 2020 I taught myself front-end, and in 2022 I joined Marbill, where I now work in a team of four front-end developers.</p>
+          <p>I didn't start in tech. I led a customer service team at Azelis in Bucharest. When we upgraded our ERP, I tested the new workflows, wrote the guides and trained the team. In 2020 I taught myself front-end, and in 2022 I joined Marbill, where I now work in a team of four front-end developers.</p>
           <p>What I like most about e-commerce is how quickly you see the result: a faster checkout or a clearer campaign page shows up in the numbers almost right away. That's also why I enjoy working closely with marketing. I'm usually the one who turns their ideas into pages we can ship, and the numbers tell us both what worked.</p>
         </div>
         <dl class="grid grid-cols-3 gap-3 self-start md:grid-cols-1 md:gap-4">
